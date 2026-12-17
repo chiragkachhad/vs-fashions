@@ -1,14 +1,7 @@
-VS FASHIONS LUXURY 3D SHOWROOM - GITHUB PAGES
+VS FASHIONS PREMIUM 3D SHOWROOM - GITHUB PAGES
+Extract this ZIP and upload index.html plus the entire catalog folder to your repository root.
+GitHub Settings > Pages > Deploy from a branch > main > /(root) > Save. Use the published URL on mobile.
 
-This ZIP contains the deploy-ready site.
-
-1. Extract the ZIP on your computer.
-2. Create a GitHub repository (public recommended).
-3. Upload index.html and the entire catalog folder into the repository root.
-4. Open Settings > Pages.
-5. Choose Deploy from a branch, select main and /(root), then Save.
-6. Wait for GitHub Pages to publish and open the displayed URL on mobile.
-
-Keep catalog/ beside index.html. It contains all original catalog pages and fabric swatches.
-Top controls: 360° auto-pan, Wide angle, Smooth view. Wide view opens fullscreen.
-Luxury showroom has three seated stylized avatars: Sunnybhai -1 (Sales), Accounts Staff, and Seth Saurin Shah (Owner/Accounts).
+Updates: open clear entry (gate removed), bright VS signboard and two side signs, designer curtains on the windows, AC units removed. Guided tour begins with a cinematic entry reveal. Colorful velvet lounge and premium accessories remain.
+Controls beside Tour: Views dropdown > 360°, Wide angle, Smooth view and Wide fullscreen.
+Mouse drag/scroll; mobile swipe/pinch/joystick; click/tap rolls; drag hanging fabric to ripple.
