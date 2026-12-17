@@ -1,7 +1,8 @@
-VS FASHIONS PREMIUM 3D SHOWROOM - GITHUB PAGES
-Extract this ZIP and upload index.html plus the entire catalog folder to your repository root.
-GitHub Settings > Pages > Deploy from a branch > main > /(root) > Save. Use the published URL on mobile.
+FIXED GITHUB PAGES PACKAGE
+This version expects all catalog JPG files at repository root, exactly matching how your current GitHub repo is laid out.
+Upload/replace index.html at the root; keep or overwrite the 126 root JPG files (page-*.jpg and sw-*.jpg).
+Do NOT place these files in a catalog subfolder. The app now loads the image paths from root.
 
-Updates: open clear entry (gate removed), bright VS signboard and two side signs, designer curtains on the windows, AC units removed. Guided tour begins with a cinematic entry reveal. Colorful velvet lounge and premium accessories remain.
-Controls beside Tour: Views dropdown > 360°, Wide angle, Smooth view and Wide fullscreen.
-Mouse drag/scroll; mobile swipe/pinch/joystick; click/tap rolls; drag hanging fabric to ripple.
+Images: page-00.jpg through page-17.jpg and sw-01-0.jpg through sw-17-*.jpg.
+The large artificial plants/trees have been removed from the luxury lounge.
+If using browser upload, add index.html and all JPGs to the repository root, commit changes, then wait for Pages deployment and hard-refresh Ctrl+Shift+R.
